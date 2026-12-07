@@ -129,5 +129,84 @@ footer { background: #101525; text-align: center; padding: 25px; color: #b5c1d5;
     background: #00d9ff;
     color: #080b16;
 }
+/* ABOUT ME SECTION */
+
+.about-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-intro {
+    margin-bottom: 40px;
+}
+
+.about-intro h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-intro span {
+    color: #00d9ff;
+}
+
+.about-intro p {
+    color: #b5c1d5;
+    line-height: 1.8;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.about-card {
+    background: #151d30;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #263650;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-7px);
+    border-color: #00d9ff;
+}
+
+.about-card h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #b5c1d5;
+    line-height: 1.8;
+}
+
+.about-philosophy {
+    margin-top: 35px;
+    padding: 30px;
+    background: #101d32;
+    border-left: 4px solid #00d9ff;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.about-philosophy h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.about-philosophy p {
+    color: #b5c1d5;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
 }
