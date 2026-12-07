@@ -72,5 +72,28 @@ footer { background: #101525; text-align: center; padding: 25px; color: #b5c1d5;
     padding: 80px 6%;
 }
 
+/* PROJECT TAGS */
+
+.project-tag {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: rgba(0, 217, 255, 0.12);
+    color: #00d9ff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* SKILLS AND PROJECT CARDS */
+
+.card {
+    text-align: left;
+    min-height: 180px;
+}
+
+.card:hover {
+    box-shadow: 0 10px 30px rgba(0, 217, 255, 0.12);
+}
 
 }
