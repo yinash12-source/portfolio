@@ -95,5 +95,39 @@ footer { background: #101525; text-align: center; padding: 25px; color: #b5c1d5;
 .card:hover {
     box-shadow: 0 10px 30px rgba(0, 217, 255, 0.12);
 }
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.hero-buttons .btn {
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.resume-btn {
+    background: transparent;
+    color: #00d9ff;
+    border: 2px solid #00d9ff;
+}
+
+.resume-btn:hover {
+    background: #00d9ff;
+    color: #080b16;
+}
+
+.download-btn {
+    background: #ffffff;
+    color: #080b16;
+}
+
+.download-btn:hover {
+    background: #00d9ff;
+    color: #080b16;
+}
 
 }
